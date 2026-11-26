@@ -24,5 +24,17 @@
         "verbosity": "INFO",
         "for": "chapter-1/asr_modern_pipeline.png",
         "from": "chapter-1/asr_modern_pipeline.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/pip-wav-subs.png",
+        "from": "chapter-4/pip-wav-subs.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/slides_merge.png",
+        "from": "chapter-4/slides_merge.png"
     }
 ]
