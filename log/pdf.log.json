@@ -42,5 +42,11 @@
         "verbosity": "INFO",
         "for": "chapter-4/slides_merge.png",
         "from": "chapter-4/slides_merge.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/image.png",
+        "from": "chapter-4/image.png"
     }
 ]
