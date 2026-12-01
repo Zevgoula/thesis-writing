@@ -28,6 +28,12 @@
     {
         "type": "LoadedResource",
         "verbosity": "INFO",
+        "for": "chapter-4/general-flowchart.png",
+        "from": "chapter-4/general-flowchart.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
         "for": "chapter-4/pip-wav-subs.png",
         "from": "chapter-4/pip-wav-subs.png"
     },
