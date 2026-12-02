@@ -46,7 +46,45 @@
     {
         "type": "LoadedResource",
         "verbosity": "INFO",
+        "for": "chapter-4/slide_21.png",
+        "from": "chapter-4/slide_21.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
         "for": "chapter-4/image.png",
         "from": "chapter-4/image.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/semantic-alignment.png",
+        "from": "chapter-4/semantic-alignment.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/quiz-generation.png",
+        "from": "chapter-4/quiz-generation.png"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
     }
 ]
