@@ -68,6 +68,86 @@
         "from": "chapter-4/quiz-generation.png"
     },
     {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/slide_04.png",
+        "from": "chapter-4/slide_04.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/slide_07.png",
+        "from": "chapter-4/slide_07.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/web-ui-diagram.png",
+        "from": "chapter-4/web-ui-diagram.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/recording.png",
+        "from": "chapter-4/recording.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/recording-2.png",
+        "from": "chapter-4/recording-2.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/quiz-0.png",
+        "from": "chapter-4/quiz-0.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/quiz-1.png",
+        "from": "chapter-4/quiz-1.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-4/quiz-2.png",
+        "from": "chapter-4/quiz-2.png"
+    },
+    {
+        "type": "InlineNotRendered",
+        "verbosity": "INFO",
+        "contents": {
+            "c": [
+                "html",
+                "<audio>"
+            ],
+            "t": "RawInline"
+        }
+    },
+    {
+        "type": "InlineNotRendered",
+        "verbosity": "INFO",
+        "contents": {
+            "c": [
+                "html",
+                "<audio>"
+            ],
+            "t": "RawInline"
+        }
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
         "type": "MissingCharacter",
         "verbosity": "WARNING",
         "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
@@ -86,5 +166,85 @@
         "type": "MissingCharacter",
         "verbosity": "WARNING",
         "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0A7) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
+    },
+    {
+        "type": "MissingCharacter",
+        "verbosity": "WARNING",
+        "message": "There is no  (U+F0E0) in font Ubuntu Mono/OT:script=grek;language=DF"
     }
 ]
