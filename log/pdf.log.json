@@ -22,6 +22,60 @@
     {
         "type": "LoadedResource",
         "verbosity": "INFO",
+        "for": "chapter-22/ntlm_1.png",
+        "from": "chapter-22/ntlm_1.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/ntlm_2.png",
+        "from": "chapter-22/ntlm_2.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/ntlm_3.png",
+        "from": "chapter-22/ntlm_3.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/studley_1.png",
+        "from": "chapter-22/studley_1.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/studley_2.png",
+        "from": "chapter-22/studley_2.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/studley_3.png",
+        "from": "chapter-22/studley_3.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/fetch_1.png",
+        "from": "chapter-22/fetch_1.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/fetch_3.png",
+        "from": "chapter-22/fetch_3.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/fetch_2.png",
+        "from": "chapter-22/fetch_2.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
         "for": "chapter-1/asr_modern_pipeline.png",
         "from": "chapter-1/asr_modern_pipeline.png"
     },
