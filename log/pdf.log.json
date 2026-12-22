@@ -76,6 +76,24 @@
     {
         "type": "LoadedResource",
         "verbosity": "INFO",
+        "for": "chapter-22/gecko_1.png",
+        "from": "chapter-22/gecko_1.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/gecko_2.png",
+        "from": "chapter-22/gecko_2.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
+        "for": "chapter-22/gecko_3.png",
+        "from": "chapter-22/gecko_3.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
         "for": "chapter-1/asr_modern_pipeline.png",
         "from": "chapter-1/asr_modern_pipeline.png"
     },
