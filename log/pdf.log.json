@@ -94,6 +94,12 @@
     {
         "type": "LoadedResource",
         "verbosity": "INFO",
+        "for": "chapter-22/llm_dlow.png",
+        "from": "chapter-22/llm_dlow.png"
+    },
+    {
+        "type": "LoadedResource",
+        "verbosity": "INFO",
         "for": "chapter-1/asr_modern_pipeline.png",
         "from": "chapter-1/asr_modern_pipeline.png"
     },
